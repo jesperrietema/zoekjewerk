@@ -330,8 +330,8 @@
 
   // Foto per vakgebied (vacature mag ook een eigen "image" hebben)
   const SECTOR_IMG = {
-    "Sales & Commercieel": "assets/images/foto/sales.jpg",
-    "Office & Digital": "assets/images/foto/office-digital.jpg",
+    "Sales & Accountmanagement": "assets/images/foto/sales.jpg",
+    "Business & Digital": "assets/images/foto/office-digital.jpg",
     "Techniek & Bouw": "assets/images/foto/techniek-bouw.jpg",
   };
   const logoHTML = (j) => (j.logo

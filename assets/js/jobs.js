@@ -2,7 +2,7 @@
    Vacatures — pas deze lijst aan om vacatures toe te voegen of te wijzigen.
    featured: true  → wordt getoond op de homepage (maximaal 3).
    sector: gebruik altijd een van deze drie (dan werken de filters en links):
-     "Sales & Commercieel" · "Office & Digital" · "Techniek & Bouw"
+     "Sales & Accountmanagement" · "Business & Digital" · "Techniek & Bouw"
    ========================================================================== */
 
 window.ZJW_JOBS = [
@@ -11,7 +11,7 @@ window.ZJW_JOBS = [
     title: "Webdesigner",
     company: "Hamminga Digital",
     website: "https://hammingadigital.nl",
-    sector: "Office & Digital",
+    sector: "Business & Digital",
     filled: true,                                  // vacature is vervuld
     featured: true,
     summary: "Hamminga Digital bouwt premium websites en webshops voor ondernemers die willen groeien, en zet AI-workflows en AI-agents in om processen te automatiseren. Voor dit bureau zochten we een webdesigner.",
@@ -25,7 +25,7 @@ window.ZJW_JOBS = [
     id: "junior-accountmanager-groningen",        // uniek, kleine letters en streepjes
     title: "Junior Accountmanager",
     company: "Groothandel in installatietechniek", // mag ook anoniem omschreven
-    sector: "Sales & Commercieel",
+    sector: "Sales & Accountmanagement",
     location: "Groningen",
     type: "Fulltime",                              // Fulltime, Parttime of Traineeship
     hours: "40 uur",
