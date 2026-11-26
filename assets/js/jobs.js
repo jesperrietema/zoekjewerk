@@ -29,7 +29,7 @@ window.ZJW_JOBS = [
     location: "Groningen",
     type: "Fulltime",                              // Fulltime, Parttime of Traineeship
     hours: "40 uur",
-    level: "Starter",                              // bijv. Student, Starter, Young professional, Ervaren
+    level: "Starter",                              // bijv. Starter, Medior, Ervaren
     salary: "€2.800 – €3.400",
     period: "per maand",
     posted: 1,                                     // aantal dagen geleden geplaatst
