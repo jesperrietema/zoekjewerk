@@ -333,7 +333,6 @@
     "Sales & Commercieel": "assets/images/foto/sales.jpg",
     "Office & Digital": "assets/images/foto/office-digital.jpg",
     "Techniek & Bouw": "assets/images/foto/techniek-bouw.jpg",
-    "Horeca": "assets/images/foto/horeca.jpg",
   };
   const logoHTML = (j) => (j.logo
     ? `<div class="job-logo job-logo--img"><img src="${esc(j.logo)}" alt="Logo ${esc(j.company)}" loading="lazy"></div>`

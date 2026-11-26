@@ -986,10 +986,10 @@ body.menu-open .wa-float, .modal.is-open ~ .wa-float { display: none; }
 .modal__wa a { color: #0B5F33; font-weight: 600; text-decoration: underline; }
 
 
-/* Vier vakgebieden naast elkaar */
-#specialisaties .sectors { grid-template-columns: repeat(4, 1fr); }
+/* Drie vakgebieden naast elkaar */
+#specialisaties .sectors { grid-template-columns: repeat(3, 1fr); }
 #specialisaties .sector--photo { min-height: 460px; }
-@media (max-width: 1100px) { #specialisaties .sectors { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 960px) { #specialisaties .sectors { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { #specialisaties .sectors { grid-template-columns: 1fr; } }
 #featured-jobs { grid-template-columns: repeat(4, 1fr); }
 #featured-jobs .job-card__title { font-size: 19px; }
